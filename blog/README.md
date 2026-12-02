@@ -11,6 +11,8 @@
 | blog_spec.md | ブログ仕様書 |
 | design_proposal.md | デザインの現状確認と提案 |
 | tools/md2wp.py | 完成稿 → ブロック形式の変換。本文テキストが完成稿と一致することを検証する |
+| pages/request_page.wp.json | 固定ページ「お仕事のご依頼」の差し替え内容（Googleフォームへのボタンを追加） |
+| tools/update_page.py | 固定ページの本文を差し替え（適用前の本文をバックアップ） |
 | tools/post_wp.py | WordPress.com REST API で投稿（同タイトルがあれば更新）。投稿後に本文一致を確認する |
 
 ## 変換のルール（体裁のみ）
@@ -36,4 +38,5 @@ WordPress.com の REST API（public-api.wordpress.com）を使う。読み取り
 python3 tools/md2wp.py article2_final.md article3_final.md
 python3 tools/post_wp.py article2_final.wp.json 生成AI・AIツール活用 publish
 python3 tools/post_wp.py article3_final.wp.json 薬学・医療 publish
+python3 tools/update_page.py pages/request_page.wp.json
 ```
