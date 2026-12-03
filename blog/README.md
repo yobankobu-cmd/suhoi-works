@@ -48,3 +48,8 @@ python3 tools/update_page.py pages/request_page.wp.json
 |---|---|---|---|
 | 記事2 Claude・ChatGPT・Geminiは「役割分担」で使い分ける | 14 | 生成AI・AIツール活用 | https://suhoiworks.wordpress.com/?p=14 |
 | 記事3 薬学生が解説｜市販薬の添付文書は… | 15 | 薬学・医療 | https://suhoiworks.wordpress.com/?p=15 |
+
+### 変更（2026-12-03）
+- 記事3（ID 15）の公開日時を 2026-12-01 12:00（日本時間）に変更。本文・タイトル・抜粋・カテゴリーは変更なし（変更前後で一致を確認）
+- 一覧の表示順：記事2 → 記事1 → 記事3
+- 記事3のURL内の日付が 2026/12/01 に変わった。旧URL（2026/12/03/…）と短縮URL（?p=15）は新URLへ転送される
