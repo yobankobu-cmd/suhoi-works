@@ -66,3 +66,12 @@ index.html 内の各サンプル（iframe srcdoc）の本文 HTML をそのま�
 | サンプル1｜比較・解説記事 | 23 | 2026-11-30 12:00 | 制作サンプル | https://suhoiworks.wordpress.com/?p=23 |
 | サンプル2｜インタビュー・事例記事 | 32 | 2026-11-30 11:00 | 制作サンプル | https://suhoiworks.wordpress.com/?p=32 |
 | サンプル3｜LP・セールスライティング | 34 | 2026-11-30 10:00 | 制作サンプル | https://suhoiworks.wordpress.com/?p=34 |
+
+## 記事2 最終稿への差し替え（2026-12-03・未完了）
+- article2_final.md を改訂後の最終稿に更新し、article2_final.wp.json を再生成（本文2934字、変換前後の一致を確認）
+- API での差し替えは未反映：書き込み要求が WordPress.com 側で止められている
+  - wp/v2 の POST（下書き化・本文更新・空の更新とも）が「200・本文なし」で返り、何も変わらない
+  - v1.1 の POST は「403 API calls to this endpoint have been disabled.」
+  - 読み取りと /me（トークンの有効性）は正常
+- 記事2は旧版のまま公開状態。公開日時・カテゴリーとも変更なし
+- 手作業で差し替える場合：エディターの「コードエディター」に article2_final_paste.html の中身を貼り、抜粋欄にメタディスクリプションを入れる
