@@ -40,3 +40,11 @@ python3 tools/post_wp.py article2_final.wp.json 生成AI・AIツール活用 pub
 python3 tools/post_wp.py article3_final.wp.json 薬学・医療 publish
 python3 tools/update_page.py pages/request_page.wp.json
 ```
+
+## 投稿結果（2026-12-03）
+下書きで投稿し、タイトル・抜粋・本文（raw）・カテゴリーが完成稿と一致することを確認してから公開した。
+
+| 記事 | 投稿ID | カテゴリー | 公開URL（短縮） |
+|---|---|---|---|
+| 記事2 Claude・ChatGPT・Geminiは「役割分担」で使い分ける | 14 | 生成AI・AIツール活用 | https://suhoiworks.wordpress.com/?p=14 |
+| 記事3 薬学生が解説｜市販薬の添付文書は… | 15 | 薬学・医療 | https://suhoiworks.wordpress.com/?p=15 |
